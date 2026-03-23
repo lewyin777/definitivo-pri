@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pra você, Pri ❤️</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+      margin-top: 100px;
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 10px;
+      border: none;
+    }
+    #conteudo {
+      display: none;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Digite a senha 💭</h1>
+  <input type="password" id="senha" placeholder="...">
+  <br>
+  <button onclick="verificar()">Entrar</button>
+
+  <div id="conteudo">
+    <h2>Pra você, momo ❤️</h2>
+    <p>
+      Desde que você entrou na minha vida, tudo ficou mais leve.<br><br>
+      Cada conversa nossa, cada risada, cada momento…<br>
+      virou algo que eu não quero perder nunca.<br><br>
+      Você é aquele tipo de pessoa rara, que muda o dia só por existir.<br><br>
+      E eu só queria que você soubesse uma coisa:<br><br>
+      Eu amo você. ❤️
+    </p>
+  </div>
+
+  <script>
+    function verificar() {
+      var senha = document.getElementById("senha").value;
+      if (senha === "140226") {
+        document.getElementById("conteudo").style.display = "block";
+      } else {
+        alert("Senha errada 😢");
+      }
+    }
+  </script>
+
+</body>
+</html>
